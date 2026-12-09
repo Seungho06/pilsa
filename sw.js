@@ -1,5 +1,5 @@
 /* tools/build_sw.py 가 만든 파일. 직접 고치지 않는다. */
-const CACHE = 'pilsa-59a7a1abfd';
+const CACHE = 'pilsa-b5acf4c169';
 const FILES = [
   "index.html",
   "manifest.webmanifest",
